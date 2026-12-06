@@ -1,5 +1,5 @@
 :root {
-	font-size: 13px;
+	font-size: 1rem;
 
 	--color-fg: #111111;
 	--color-bg: white;
@@ -14,8 +14,8 @@
 	--font-label: "Monument Grotesk Variable", "Inter Tight", "Helvetica Neue", Arial, sans-serif;
 
 	--font-size-label: 1rem;
-	--font-size-p: calc(var(--font-size-label)*1.2);
-	--font-size-dd: calc(var(--font-size-label)*1.1);
+	--font-size-p: 1rem;
+	--font-size-dd: 1rem;
 	--font-size-h1: calc(var(--font-size-label)*2.6);
 
 	--line-height-label: calc(var(--font-size-label)*1.1);
